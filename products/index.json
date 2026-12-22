@@ -1,0 +1,342 @@
+{
+  "211-lines": {
+    "rank": 13,
+    "group": 2389683,
+    "vertices": 94549,
+    "shape": [
+      384,
+      305
+    ],
+    "first_ray": [
+      0,
+      0
+    ],
+    "candidate_cells": 92005,
+    "cells": 90445,
+    "partner": 13,
+    "mutual": true,
+    "matching_centers": 91999,
+    "ambiguous": 0,
+    "area_voxels2": 1763949.6948857028,
+    "area_mm2": 154.6049765214338,
+    "measured_grid": "SF-1a1bea904a6c3a-0013-measured.tifxyz",
+    "flat_grid": "SF-1a1bea904a6c3a-0013-flat.tifxyz",
+    "flatten": {
+      "input": {
+        "cells": 90445,
+        "area_voxels2": 1763949.6948857028,
+        "fraction_within_10pct": 0.4272651887887667,
+        "fraction_within_20pct": 0.6179114378904307,
+        "median_largest_error": 0.13192314226717716,
+        "p95_largest_error": 0.8071040368501201,
+        "min_stretch": 1.0,
+        "max_stretch": 2.7950849718747373
+      },
+      "output": {
+        "cells": 109076,
+        "area_voxels2": 1741442.6269904133,
+        "fraction_within_10pct": 0.9831814514650336,
+        "fraction_within_20pct": 0.9994178371044042,
+        "median_largest_error": 0.0211337288207602,
+        "p95_largest_error": 0.07438427748449813,
+        "min_stretch": 0.8091131898793912,
+        "max_stretch": 1.425804940963721
+      },
+      "iterations": 14,
+      "stride": 4,
+      "rms": [
+        0.04367578864190806,
+        0.028742938344571773,
+        0.021759891200900727,
+        0.018008276035256586,
+        0.015739691655850416,
+        0.014256206035949575,
+        0.013239286220357865,
+        0.012521069173823559,
+        0.012002910228602224,
+        0.011622742144023583,
+        0.011339855989498283,
+        0.01112679676822821,
+        0.010964643746049805,
+        0.010840112937900678
+      ],
+      "cut_cells": 57,
+      "folds": 0,
+      "collisions": 0
+    },
+    "case": "211",
+    "comparison": "lines"
+  },
+  "306-w074": {
+    "rank": 3,
+    "group": 4431696,
+    "vertices": 119252,
+    "shape": [
+      384,
+      384
+    ],
+    "first_ray": [
+      0,
+      0
+    ],
+    "candidate_cells": 111227,
+    "cells": 105297,
+    "partner": 2,
+    "mutual": true,
+    "matching_centers": 110724,
+    "ambiguous": 0,
+    "area_voxels2": 2289796.5801942013,
+    "area_mm2": 170.93239879286506,
+    "measured_grid": "SF-8dc000e7676803-0003-measured.tifxyz",
+    "flat_grid": "SF-8dc000e7676803-0003-flat.tifxyz",
+    "flatten": {
+      "input": {
+        "cells": 105297,
+        "area_voxels2": 2289796.5801942013,
+        "fraction_within_10pct": 0.10480830413022213,
+        "fraction_within_20pct": 0.29957168770240367,
+        "median_largest_error": 0.30503831361381883,
+        "p95_largest_error": 0.8200274723201295,
+        "min_stretch": 1.0,
+        "max_stretch": 3.082207001484488
+      },
+      "output": {
+        "cells": 139177,
+        "area_voxels2": 2216624.151607935,
+        "fraction_within_10pct": 0.9570403155693828,
+        "fraction_within_20pct": 0.9978229161427534,
+        "median_largest_error": 0.03177486392967388,
+        "p95_largest_error": 0.09549580469109233,
+        "min_stretch": 0.6831020940755409,
+        "max_stretch": 1.4016548443456938
+      },
+      "iterations": 14,
+      "stride": 4,
+      "rms": [
+        0.07591491013658157,
+        0.05544279968935011,
+        0.04537548970702928,
+        0.03928651066017289,
+        0.03515123719590385,
+        0.03214825791604267,
+        0.02988049518590318,
+        0.02812551405522738,
+        0.026744500521133606,
+        0.025644273010089886,
+        0.024759149884495058,
+        0.024041243132693242,
+        0.023454781781592562,
+        0.022972564103853548
+      ],
+      "cut_cells": 217,
+      "folds": 0,
+      "collisions": 0
+    },
+    "case": "306",
+    "comparison": "w074"
+  },
+  "841-w00": {
+    "rank": 8,
+    "group": 1561256,
+    "vertices": 95297,
+    "shape": [
+      384,
+      384
+    ],
+    "first_ray": [
+      0,
+      0
+    ],
+    "candidate_cells": 81358,
+    "cells": 45375,
+    "partner": 4,
+    "mutual": true,
+    "matching_centers": 51084,
+    "ambiguous": 0,
+    "area_voxels2": 1005614.9801198518,
+    "area_mm2": 88.21451303901449,
+    "measured_grid": "SF-f221483c2513e1-0008-measured.tifxyz",
+    "flat_grid": "SF-f221483c2513e1-0008-flat.tifxyz",
+    "flatten": {
+      "input": {
+        "cells": 45375,
+        "area_voxels2": 1005614.9801198518,
+        "fraction_within_10pct": 0.06673278236914601,
+        "fraction_within_20pct": 0.18629201101928375,
+        "median_largest_error": 0.3520817282989961,
+        "p95_largest_error": 0.7677669529663689,
+        "min_stretch": 1.0,
+        "max_stretch": 2.7866871012009944
+      },
+      "output": {
+        "cells": 58716,
+        "area_voxels2": 934196.9859601033,
+        "fraction_within_10pct": 0.8945347094488726,
+        "fraction_within_20pct": 0.98724368144969,
+        "median_largest_error": 0.04452140585871073,
+        "p95_largest_error": 0.13353772772831976,
+        "min_stretch": 0.7130039827906076,
+        "max_stretch": 1.5904029833028384
+      },
+      "iterations": 14,
+      "stride": 4,
+      "rms": [
+        0.08862577349115816,
+        0.06385587151823675,
+        0.05525783314567544,
+        0.051360933826994,
+        0.04928068964352051,
+        0.04803903568791721,
+        0.04723622689852244,
+        0.046685466110174274,
+        0.04629016523106098,
+        0.04599625414488475,
+        0.0457714769477646,
+        0.04559557183957628,
+        0.04545526002722454,
+        0.0453415267311141
+      ],
+      "cut_cells": 182,
+      "folds": 0,
+      "collisions": 0
+    },
+    "case": "841",
+    "comparison": "w00"
+  },
+  "1447-w058": {
+    "rank": 27,
+    "group": 4846956,
+    "vertices": 48613,
+    "shape": [
+      283,
+      359
+    ],
+    "first_ray": [
+      404,
+      0
+    ],
+    "candidate_cells": 45896,
+    "cells": 44029,
+    "partner": 26,
+    "mutual": true,
+    "matching_centers": 45851,
+    "ambiguous": 0,
+    "area_voxels2": 996716.8985892913,
+    "area_mm2": 74.40451779293116,
+    "measured_grid": "SF-dd7bf675deff2d-0027-measured.tifxyz",
+    "flat_grid": "SF-dd7bf675deff2d-0027-flat.tifxyz",
+    "flatten": {
+      "input": {
+        "cells": 44029,
+        "area_voxels2": 996716.8985892913,
+        "fraction_within_10pct": 0.09893479297735583,
+        "fraction_within_20pct": 0.14115696472779304,
+        "median_largest_error": 0.41421356237309515,
+        "p95_largest_error": 0.8027756377319946,
+        "min_stretch": 1.0,
+        "max_stretch": 2.883140648667699
+      },
+      "output": {
+        "cells": 60740,
+        "area_voxels2": 970017.414546093,
+        "fraction_within_10pct": 0.9505679947316431,
+        "fraction_within_20pct": 0.9957853144550544,
+        "median_largest_error": 0.036523344020082726,
+        "p95_largest_error": 0.09961378720240274,
+        "min_stretch": 0.6420083914923386,
+        "max_stretch": 1.620398773395595
+      },
+      "iterations": 14,
+      "stride": 4,
+      "rms": [
+        0.0680704182642845,
+        0.049588708016932444,
+        0.04344570561622536,
+        0.04075546646344164,
+        0.03928307802307323,
+        0.038355055755820835,
+        0.03771623454646471,
+        0.03724946032866554,
+        0.036893223023155834,
+        0.03661215094864012,
+        0.03638452951181182,
+        0.036196333115799124,
+        0.0360381129239541,
+        0.0359032688373942
+      ],
+      "cut_cells": 110,
+      "folds": 0,
+      "collisions": 0
+    },
+    "case": "1447",
+    "comparison": "w058"
+  },
+  "1447-w060": {
+    "rank": 13,
+    "group": 2233514,
+    "vertices": 64133,
+    "shape": [
+      256,
+      368
+    ],
+    "first_ray": [
+      0,
+      0
+    ],
+    "candidate_cells": 58353,
+    "cells": 54318,
+    "partner": 12,
+    "mutual": true,
+    "matching_centers": 58253,
+    "ambiguous": 0,
+    "area_voxels2": 1094628.7763845704,
+    "area_mm2": 81.71360030559762,
+    "measured_grid": "SF-f6f5eac4edd7bc-0013-measured.tifxyz",
+    "flat_grid": "SF-f6f5eac4edd7bc-0013-flat.tifxyz",
+    "flatten": {
+      "input": {
+        "cells": 54318,
+        "area_voxels2": 1094628.7763845706,
+        "fraction_within_10pct": 0.17913030671232372,
+        "fraction_within_20pct": 0.40308001030965795,
+        "median_largest_error": 0.25,
+        "p95_largest_error": 0.5461646096066226,
+        "min_stretch": 1.0,
+        "max_stretch": 2.4302777619029476
+      },
+      "output": {
+        "cells": 65712,
+        "area_voxels2": 1049638.7014726994,
+        "fraction_within_10pct": 0.9731708059410762,
+        "fraction_within_20pct": 0.999482590698807,
+        "median_largest_error": 0.030096619542756053,
+        "p95_largest_error": 0.0854329911336944,
+        "min_stretch": 0.7959720846917403,
+        "max_stretch": 1.2655719880016751
+      },
+      "iterations": 14,
+      "stride": 4,
+      "rms": [
+        0.06178019343519921,
+        0.0412531698568236,
+        0.03333729652556807,
+        0.029300266213008578,
+        0.026873862542105983,
+        0.025269878786850702,
+        0.024150357495740918,
+        0.02334263130390465,
+        0.022746540051175063,
+        0.02229897099283144,
+        0.0219580275987525,
+        0.02169494893138259,
+        0.021489535253593185,
+        0.021327359340124225
+      ],
+      "cut_cells": 96,
+      "folds": 0,
+      "collisions": 0
+    },
+    "case": "1447",
+    "comparison": "w060"
+  }
+}

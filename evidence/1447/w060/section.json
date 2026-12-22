@@ -1,0 +1,764 @@
+{
+  "components": [
+    {
+      "id": 1,
+      "size": 170388,
+      "median_xyz": [
+        4682.288818359375,
+        3612.053466796875,
+        13600.4775390625
+      ],
+      "comparisons": {
+        "raster": {
+          "n": 170388,
+          "covered": 64423,
+          "near": 43538,
+          "within_one": 13238,
+          "off_negative": 818,
+          "off_positive": 655,
+          "away": 2838,
+          "residual_median": -0.9250160753726959
+        },
+        "ranked": {
+          "n": 170388,
+          "covered": 73744,
+          "near": 46955,
+          "within_one": 14428,
+          "off_negative": 780,
+          "off_positive": 1648,
+          "away": 5636,
+          "residual_median": -0.7989501953125
+        },
+        "paired": {
+          "n": 170388,
+          "covered": 68310,
+          "near": 44777,
+          "within_one": 13619,
+          "off_negative": 636,
+          "off_positive": 1170,
+          "away": 4041,
+          "residual_median": -0.8316434323787689
+        }
+      }
+    }
+  ],
+  "sections": {
+    "13248": {
+      "center_xy": [
+        4766,
+        3612
+      ],
+      "reason": "matched",
+      "source": "3f244845132f1034bf9fc95ba5580f78bc579e647ee35a2ead2bfb6a9cae9c2a",
+      "common_columns": 1064,
+      "reference": {
+        "segments": 4192,
+        "columns": 1419,
+        "depth_matches": 1419,
+        "shared_xy_rays": 1419,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 1393,
+            "stations": 1393,
+            "median": 102.25731878904026,
+            "above_85": 986,
+            "under_50": 107,
+            "middle_minus_flanks": -1.0056879771512612,
+            "offset_means": [
+              102.21356081784847,
+              101.16332877818223,
+              99.26037212626697,
+              96.53794674676672,
+              99.32381921852146
+            ]
+          },
+          "common": {
+            "n": 1064,
+            "stations": 1064,
+            "median": 105.679414763041,
+            "above_85": 815,
+            "under_50": 61,
+            "middle_minus_flanks": 3.166653474477279,
+            "offset_means": [
+              102.41161881981398,
+              104.74656827582388,
+              103.75823763457647,
+              101.65116332594683,
+              100.50652399126037
+            ]
+          }
+        }
+      },
+      "raster": {
+        "segments": 274,
+        "columns": 1096,
+        "depth_matches": 618,
+        "shared_xy_rays": 1096,
+        "other_depth": 44,
+        "intensity": {
+          "all": {
+            "n": 1096,
+            "stations": 1096,
+            "median": 105.875,
+            "above_85": 820,
+            "under_50": 74,
+            "middle_minus_flanks": -1.0625,
+            "offset_means": [
+              102.29778740875912,
+              96.51368613138686,
+              101.04254105839416,
+              103.86918339416059,
+              101.5493841240876
+            ]
+          },
+          "common": {
+            "n": 1064,
+            "stations": 1064,
+            "median": 106.25,
+            "above_85": 800,
+            "under_50": 68,
+            "middle_minus_flanks": -1.0625,
+            "offset_means": [
+              102.55733082706767,
+              96.56426221804512,
+              101.41494360902256,
+              104.52584586466165,
+              102.1829182330827
+            ]
+          }
+        }
+      },
+      "ranked": {
+        "segments": 322,
+        "columns": 1288,
+        "depth_matches": 667,
+        "shared_xy_rays": 1288,
+        "other_depth": 44,
+        "intensity": {
+          "all": {
+            "n": 1280,
+            "stations": 1280,
+            "median": 105.54166666666666,
+            "above_85": 990,
+            "under_50": 74,
+            "middle_minus_flanks": -3.0,
+            "offset_means": [
+              103.633984375,
+              97.256640625,
+              101.7994140625,
+              104.2470703125,
+              104.08388671875
+            ]
+          },
+          "common": {
+            "n": 1064,
+            "stations": 1064,
+            "median": 106.25,
+            "above_85": 800,
+            "under_50": 68,
+            "middle_minus_flanks": -1.0625,
+            "offset_means": [
+              102.55733082706767,
+              96.56426221804512,
+              101.41494360902256,
+              104.52584586466165,
+              102.1829182330827
+            ]
+          }
+        }
+      },
+      "paired": {
+        "segments": 307,
+        "columns": 1228,
+        "depth_matches": 640,
+        "shared_xy_rays": 1228,
+        "other_depth": 40,
+        "intensity": {
+          "all": {
+            "n": 1224,
+            "stations": 1224,
+            "median": 105.45833333333334,
+            "above_85": 946,
+            "under_50": 68,
+            "middle_minus_flanks": -3.4166666666666643,
+            "offset_means": [
+              104.02175245098039,
+              97.08384395424837,
+              101.97855392156863,
+              104.58803104575163,
+              104.47058823529412
+            ]
+          },
+          "common": {
+            "n": 1064,
+            "stations": 1064,
+            "median": 106.25,
+            "above_85": 800,
+            "under_50": 68,
+            "middle_minus_flanks": -1.0625,
+            "offset_means": [
+              102.55733082706767,
+              96.56426221804512,
+              101.41494360902256,
+              104.52584586466165,
+              102.1829182330827
+            ]
+          }
+        }
+      },
+      "flat": {
+        "segments": 748,
+        "columns": 1204,
+        "depth_matches": 623,
+        "shared_xy_rays": 1204,
+        "other_depth": 36,
+        "intensity": {
+          "all": {
+            "n": 1203,
+            "stations": 1203,
+            "median": 105.45729800540676,
+            "above_85": 932,
+            "under_50": 69,
+            "middle_minus_flanks": -4.137507855942047,
+            "offset_means": [
+              104.37004390354326,
+              97.29361924530681,
+              102.00874799900116,
+              104.50197541423914,
+              105.16935808656238
+            ]
+          },
+          "common": {
+            "n": 1052,
+            "stations": 1052,
+            "median": 106.3556558546843,
+            "above_85": 794,
+            "under_50": 69,
+            "middle_minus_flanks": -1.5092643641198364,
+            "offset_means": [
+              102.9918024109403,
+              96.85399993572597,
+              101.4799521731942,
+              104.41025167271677,
+              102.97113875404608
+            ]
+          }
+        }
+      }
+    },
+    "13626": {
+      "center_xy": [
+        4360,
+        3981
+      ],
+      "reason": "matched",
+      "source": "a1ca495a70c0e1cc6dea985f3d8f8833bcacf7c9b622aaf3de4d4bd2f7b10878",
+      "common_columns": 180,
+      "reference": {
+        "segments": 4218,
+        "columns": 1236,
+        "depth_matches": 1236,
+        "shared_xy_rays": 1236,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 1220,
+            "stations": 1220,
+            "median": 86.96801601908805,
+            "above_85": 641,
+            "under_50": 128,
+            "middle_minus_flanks": 3.5039418924401033,
+            "offset_means": [
+              82.02310925864424,
+              89.16412893494699,
+              88.38880412143074,
+              88.18394177096627,
+              85.16770681621158
+            ]
+          },
+          "common": {
+            "n": 180,
+            "stations": 180,
+            "median": 82.64697385754576,
+            "above_85": 87,
+            "under_50": 15,
+            "middle_minus_flanks": 23.377792861178932,
+            "offset_means": [
+              71.23177755697908,
+              97.3046891237371,
+              88.01782008917904,
+              81.56453269140144,
+              60.11510421196128
+            ]
+          }
+        }
+      },
+      "raster": {
+        "segments": 106,
+        "columns": 212,
+        "depth_matches": 32,
+        "shared_xy_rays": 212,
+        "other_depth": 12,
+        "intensity": {
+          "all": {
+            "n": 212,
+            "stations": 212,
+            "median": 100.5,
+            "above_85": 128,
+            "under_50": 27,
+            "middle_minus_flanks": -6.458333333333336,
+            "offset_means": [
+              96.23879716981132,
+              91.79481132075472,
+              99.40271226415095,
+              108.32075471698113,
+              100.06014150943396
+            ]
+          },
+          "common": {
+            "n": 180,
+            "stations": 180,
+            "median": 100.5,
+            "above_85": 112,
+            "under_50": 25,
+            "middle_minus_flanks": -6.625,
+            "offset_means": [
+              99.96041666666666,
+              90.12361111111112,
+              98.2923611111111,
+              108.30416666666666,
+              100.40763888888888
+            ]
+          }
+        }
+      },
+      "ranked": {
+        "segments": 132,
+        "columns": 264,
+        "depth_matches": 32,
+        "shared_xy_rays": 264,
+        "other_depth": 12,
+        "intensity": {
+          "all": {
+            "n": 264,
+            "stations": 264,
+            "median": 96.125,
+            "above_85": 158,
+            "under_50": 33,
+            "middle_minus_flanks": -6.541666666666664,
+            "offset_means": [
+              95.93181818181819,
+              90.2471590909091,
+              97.8811553030303,
+              106.953125,
+              101.11174242424242
+            ]
+          },
+          "common": {
+            "n": 180,
+            "stations": 180,
+            "median": 100.5,
+            "above_85": 112,
+            "under_50": 25,
+            "middle_minus_flanks": -6.625,
+            "offset_means": [
+              99.96041666666666,
+              90.12361111111112,
+              98.2923611111111,
+              108.30416666666666,
+              100.40763888888888
+            ]
+          }
+        }
+      },
+      "paired": {
+        "segments": 112,
+        "columns": 224,
+        "depth_matches": 24,
+        "shared_xy_rays": 224,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 224,
+            "stations": 224,
+            "median": 95.41666666666666,
+            "above_85": 135,
+            "under_50": 27,
+            "middle_minus_flanks": -7.072916666666664,
+            "offset_means": [
+              98.74441964285714,
+              88.36774553571429,
+              96.33537946428571,
+              106.61383928571429,
+              100.28794642857143
+            ]
+          },
+          "common": {
+            "n": 180,
+            "stations": 180,
+            "median": 100.5,
+            "above_85": 112,
+            "under_50": 25,
+            "middle_minus_flanks": -6.625,
+            "offset_means": [
+              99.96041666666666,
+              90.12361111111112,
+              98.2923611111111,
+              108.30416666666666,
+              100.40763888888888
+            ]
+          }
+        }
+      },
+      "flat": {
+        "segments": 106,
+        "columns": 202,
+        "depth_matches": 14,
+        "shared_xy_rays": 202,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 202,
+            "stations": 202,
+            "median": 91.13220830215687,
+            "above_85": 117,
+            "under_50": 28,
+            "middle_minus_flanks": -9.74798946994634,
+            "offset_means": [
+              102.25436960770574,
+              84.88481077040674,
+              94.04986030868356,
+              106.18601755981936,
+              100.16801791219575
+            ]
+          },
+          "common": {
+            "n": 167,
+            "stations": 167,
+            "median": 100.1673607127941,
+            "above_85": 101,
+            "under_50": 26,
+            "middle_minus_flanks": -7.866017518268265,
+            "offset_means": [
+              103.1031706120491,
+              87.98076309001095,
+              96.91396169183875,
+              107.97930551896839,
+              100.58594062190723
+            ]
+          }
+        }
+      }
+    },
+    "13632": {
+      "center_xy": [
+        4358,
+        3992
+      ],
+      "reason": "matched",
+      "source": "fd98b8c9b3f30875bffec22a26fc1d7807989c45e5470edabf42e793422b6cc5",
+      "common_columns": 172,
+      "reference": {
+        "segments": 4218,
+        "columns": 1229,
+        "depth_matches": 1229,
+        "shared_xy_rays": 1229,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 1212,
+            "stations": 1212,
+            "median": 81.00377480732686,
+            "above_85": 576,
+            "under_50": 265,
+            "middle_minus_flanks": 1.0406699075266488,
+            "offset_means": [
+              85.90602903347572,
+              85.08825345107799,
+              81.94165075735371,
+              79.94115105475565,
+              81.7007778258978
+            ]
+          },
+          "common": {
+            "n": 172,
+            "stations": 172,
+            "median": 58.24208505184015,
+            "above_85": 47,
+            "under_50": 58,
+            "middle_minus_flanks": 3.0250872257066703,
+            "offset_means": [
+              76.31437959622465,
+              80.46068396200052,
+              67.24262059260346,
+              60.78304363218459,
+              57.60820214883001
+            ]
+          }
+        }
+      },
+      "raster": {
+        "segments": 47,
+        "columns": 188,
+        "depth_matches": 20,
+        "shared_xy_rays": 188,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 188,
+            "stations": 188,
+            "median": 92.33333333333333,
+            "above_85": 111,
+            "under_50": 6,
+            "middle_minus_flanks": -7.125,
+            "offset_means": [
+              102.79654255319149,
+              81.45744680851064,
+              96.92021276595744,
+              109.18284574468085,
+              94.82114361702128
+            ]
+          },
+          "common": {
+            "n": 172,
+            "stations": 172,
+            "median": 91.91666666666666,
+            "above_85": 99,
+            "under_50": 4,
+            "middle_minus_flanks": -6.708333333333332,
+            "offset_means": [
+              105.86627906976744,
+              79.4498546511628,
+              95.78924418604652,
+              108.59593023255815,
+              92.08720930232558
+            ]
+          }
+        }
+      },
+      "ranked": {
+        "segments": 73,
+        "columns": 292,
+        "depth_matches": 20,
+        "shared_xy_rays": 292,
+        "other_depth": 36,
+        "intensity": {
+          "all": {
+            "n": 292,
+            "stations": 292,
+            "median": 95.35416666666666,
+            "above_85": 176,
+            "under_50": 27,
+            "middle_minus_flanks": -3.354166666666668,
+            "offset_means": [
+              92.82277397260275,
+              82.42893835616438,
+              95.76284246575342,
+              108.05222602739725,
+              92.35445205479452
+            ]
+          },
+          "common": {
+            "n": 172,
+            "stations": 172,
+            "median": 91.91666666666666,
+            "above_85": 99,
+            "under_50": 4,
+            "middle_minus_flanks": -6.708333333333332,
+            "offset_means": [
+              105.86627906976744,
+              79.4498546511628,
+              95.78924418604652,
+              108.59593023255815,
+              92.08720930232558
+            ]
+          }
+        }
+      },
+      "paired": {
+        "segments": 58,
+        "columns": 232,
+        "depth_matches": 12,
+        "shared_xy_rays": 232,
+        "other_depth": 4,
+        "intensity": {
+          "all": {
+            "n": 232,
+            "stations": 232,
+            "median": 87.0,
+            "above_85": 120,
+            "under_50": 25,
+            "middle_minus_flanks": -11.708333333333336,
+            "offset_means": [
+              102.79525862068965,
+              76.15032327586206,
+              89.51616379310344,
+              102.14870689655173,
+              93.07489224137932
+            ]
+          },
+          "common": {
+            "n": 172,
+            "stations": 172,
+            "median": 91.91666666666666,
+            "above_85": 99,
+            "under_50": 4,
+            "middle_minus_flanks": -6.708333333333332,
+            "offset_means": [
+              105.86627906976744,
+              79.4498546511628,
+              95.78924418604652,
+              108.59593023255815,
+              92.08720930232558
+            ]
+          }
+        }
+      },
+      "flat": {
+        "segments": 108,
+        "columns": 208,
+        "depth_matches": 4,
+        "shared_xy_rays": 208,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 208,
+            "stations": 208,
+            "median": 84.90921621677398,
+            "above_85": 103,
+            "under_50": 25,
+            "middle_minus_flanks": -14.077630915865178,
+            "offset_means": [
+              104.67851227881413,
+              73.52943559699469,
+              86.58368888939809,
+              98.82228760422414,
+              92.1275616867706
+            ]
+          },
+          "common": {
+            "n": 161,
+            "stations": 161,
+            "median": 89.19711791733971,
+            "above_85": 88,
+            "under_50": 4,
+            "middle_minus_flanks": -8.375012002945674,
+            "offset_means": [
+              108.82386637862203,
+              74.97773995312336,
+              91.66409741809771,
+              105.01899042799654,
+              90.57322760842057
+            ]
+          }
+        }
+      }
+    },
+    "14016": {
+      "center_xy": [
+        4561,
+        3598
+      ],
+      "reason": "reference",
+      "source": "2d40bd2ecf976f88f7ce7c80e5e29c831e01161f864592f6de5e202574a20c13",
+      "common_columns": 0,
+      "reference": {
+        "segments": 4178,
+        "columns": 1058,
+        "depth_matches": 1058,
+        "shared_xy_rays": 1058,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 1044,
+            "stations": 1044,
+            "median": 90.49488939739058,
+            "above_85": 565,
+            "under_50": 215,
+            "middle_minus_flanks": -9.014034581033641,
+            "offset_means": [
+              94.77736068389555,
+              89.30444887040252,
+              86.96855877272422,
+              85.12685728789596,
+              96.25355384789061
+            ]
+          },
+          "common": {
+            "n": 0,
+            "stations": 0
+          }
+        }
+      },
+      "raster": {
+        "segments": 0,
+        "columns": 0,
+        "depth_matches": 0,
+        "shared_xy_rays": 0,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 0,
+            "stations": 0
+          },
+          "common": {
+            "n": 0,
+            "stations": 0
+          }
+        }
+      },
+      "ranked": {
+        "segments": 0,
+        "columns": 0,
+        "depth_matches": 0,
+        "shared_xy_rays": 0,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 0,
+            "stations": 0
+          },
+          "common": {
+            "n": 0,
+            "stations": 0
+          }
+        }
+      },
+      "paired": {
+        "segments": 0,
+        "columns": 0,
+        "depth_matches": 0,
+        "shared_xy_rays": 0,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 0,
+            "stations": 0
+          },
+          "common": {
+            "n": 0,
+            "stations": 0
+          }
+        }
+      },
+      "flat": {
+        "segments": 0,
+        "columns": 0,
+        "depth_matches": 0,
+        "shared_xy_rays": 0,
+        "other_depth": 0,
+        "intensity": {
+          "all": {
+            "n": 0,
+            "stations": 0
+          },
+          "common": {
+            "n": 0,
+            "stations": 0
+          }
+        }
+      }
+    }
+  }
+}

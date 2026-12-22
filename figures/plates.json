@@ -1,0 +1,172 @@
+{
+  "211-lines-z8064": {
+    "xywh": [
+      3166,
+      3241,
+      492,
+      326
+    ],
+    "source": "6bf6ff85c256dd9094763fc074a2fc1fd1c8a79abfc27f506424b2793963a519",
+    "sha256": "93a29a5bc75cb3559ad4952dca754937df8ac729b6aea307959d73ec14d93bf8"
+  },
+  "211-lines-z8448": {
+    "xywh": [
+      3175,
+      3178,
+      492,
+      326
+    ],
+    "source": "cd9b4b3d9d00d49d72f153fc9ed9faebfd55e25c8397d9a2f70e037a57217bc8",
+    "sha256": "3dde5ff3b6a40b458d82b9a7a6682448a3e3021f28f061c7eb01d4d6d0c0d1cd"
+  },
+  "211-lines-z8832": {
+    "xywh": [
+      2832,
+      3269,
+      492,
+      326
+    ],
+    "source": "0b97419256f7c683545c94ce61b8099eea0cf6da4e9dee074457a0aecf0aa033",
+    "sha256": "48337abb3d0430a02a5833ba67a4be36fa6a5751b47107704979cad78affb699"
+  },
+  "306-w074-z8832": {
+    "xywh": [
+      4102,
+      3130,
+      492,
+      326
+    ],
+    "source": "4005819a32924926aca0e24e6e9e3ddf0ace8c89a43231e46850e889c06dd245",
+    "sha256": "40a9e92628f892f951b4b6e96c37b5366d8dc49a8cacda36be9784a71a348e95"
+  },
+  "306-w074-z9216": {
+    "xywh": [
+      4023,
+      2764,
+      492,
+      326
+    ],
+    "source": "169250ff11401f5bf4db2fbd2ffe8753d5dfaffd57636b4fceffd60521154b14",
+    "sha256": "0afa65d516c2694c53c658a250117334b9fe7ec7ebb37b8287b52fb26424e7f6"
+  },
+  "306-w074-z9600": {
+    "xywh": [
+      4168,
+      2457,
+      492,
+      326
+    ],
+    "source": "ad9d88415a422c5049d85d32e0d74c0c05241fa37fddbc53336a56c70aba9722",
+    "sha256": "174a223a93505304d155a3a7ddac935a89b7829b9dcb88cb374f0baf87bf84f7"
+  },
+  "841-w00-z14016": {
+    "xywh": [
+      3903,
+      3489,
+      492,
+      326
+    ],
+    "source": "027a0d97376307fa76184a542d57fb4affd7ff8abcb910e9cb6aa2eaa4d42425",
+    "sha256": "0459b01ce00ce5af0606c22f3964a779443b8ebf745a07e096f80aba1cd5ab9b"
+  },
+  "841-w00-z14400": {
+    "xywh": [
+      3281,
+      4079,
+      492,
+      326
+    ],
+    "source": "b6c60cfc160a9e3d0723d682287cb058678e28f465ec89c5270958cd89e51576",
+    "sha256": "01ed61f5bc66288b77f2f1ec5e2857959236b6873cb7ca9cb2720046d1b299c5"
+  },
+  "841-w00-z14784": {
+    "xywh": [
+      3289,
+      3008,
+      492,
+      326
+    ],
+    "source": "55a5d71d616b3a23a7673cb4392f48ea11ff599afe4e02f3493e59e407454d6d",
+    "sha256": "b6fa94837cc4c1f1745cd92972af0e2a47a2f2e711b585fb4a8752cae431195f"
+  },
+  "1447-w058-z13248": {
+    "xywh": [
+      4469,
+      3456,
+      492,
+      326
+    ],
+    "source": "3f244845132f1034bf9fc95ba5580f78bc579e647ee35a2ead2bfb6a9cae9c2a",
+    "sha256": "901f0d878351797e29542b9d5ad69d7890fd909955789dca7a53f3d8333f7cb1"
+  },
+  "1447-w058-z13626": {
+    "xywh": [
+      4410,
+      3550,
+      492,
+      326
+    ],
+    "source": "a1ca495a70c0e1cc6dea985f3d8f8833bcacf7c9b622aaf3de4d4bd2f7b10878",
+    "sha256": "82970e4c0c720cefe090c61d77ad63b8bd6b9b7c80cb7bd210a37c59125477ee"
+  },
+  "1447-w058-z13632": {
+    "xywh": [
+      4840,
+      3072,
+      492,
+      326
+    ],
+    "source": "fd98b8c9b3f30875bffec22a26fc1d7807989c45e5470edabf42e793422b6cc5",
+    "sha256": "208d8d5fa17df2a32b9d2d9b474154aebd1949589b1ae29b5b299d89ca0f5952"
+  },
+  "1447-w058-z14016": {
+    "xywh": [
+      4198,
+      3544,
+      492,
+      326
+    ],
+    "source": "2d40bd2ecf976f88f7ce7c80e5e29c831e01161f864592f6de5e202574a20c13",
+    "sha256": "1c69eee166df92e2612c8353f14afc6ae0ece1b98bc90144675663ac3e1e17a4"
+  },
+  "1447-w060-z13248": {
+    "xywh": [
+      4520,
+      3449,
+      492,
+      326
+    ],
+    "source": "3f244845132f1034bf9fc95ba5580f78bc579e647ee35a2ead2bfb6a9cae9c2a",
+    "sha256": "86ccf6f83480e84ac556a85308e51a810ab82319174903adc5413fbfeb78b5d3"
+  },
+  "1447-w060-z13626": {
+    "xywh": [
+      4114,
+      3818,
+      492,
+      326
+    ],
+    "source": "a1ca495a70c0e1cc6dea985f3d8f8833bcacf7c9b622aaf3de4d4bd2f7b10878",
+    "sha256": "2aa29f09982bfdd60f6497b49113981a597a39c78e008df05cf5eb7fe0a31173"
+  },
+  "1447-w060-z13632": {
+    "xywh": [
+      4112,
+      3829,
+      492,
+      326
+    ],
+    "source": "fd98b8c9b3f30875bffec22a26fc1d7807989c45e5470edabf42e793422b6cc5",
+    "sha256": "9ae20c686db777f32dd802e617a70af3155c85ecbd399a95b270013c6eba9d56"
+  },
+  "1447-w060-z14016": {
+    "xywh": [
+      4315,
+      3435,
+      492,
+      326
+    ],
+    "source": "2d40bd2ecf976f88f7ce7c80e5e29c831e01161f864592f6de5e202574a20c13",
+    "sha256": "0135b4698de457def65df853c31d002352df3ae5aa5ea4a4bbe20f5d68de9f87"
+  }
+}

@@ -1,0 +1,693 @@
+{
+  "grids": 137,
+  "cells": 11766380,
+  "vertices": 12092395,
+  "largest_error": 0.0008544921875,
+  "files": {
+    "1447/sheet-0000/SF-fe86d8b5f2b652-0000-flat.tifxyz": {
+      "vertices": 125632,
+      "cells": 122482,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0000/SF-fe86d8b5f2b652-0000-measured.tifxyz": {
+      "vertices": 97031,
+      "cells": 94325,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0001/SF-e9cc65e400772a-0001-flat.tifxyz": {
+      "vertices": 124911,
+      "cells": 122597,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0001/SF-e9cc65e400772a-0001-measured.tifxyz": {
+      "vertices": 96943,
+      "cells": 94965,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0002/SF-ad793b8cea510e-0002-flat.tifxyz": {
+      "vertices": 120080,
+      "cells": 117191,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0002/SF-ad793b8cea510e-0002-measured.tifxyz": {
+      "vertices": 92945,
+      "cells": 90436,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0003/SF-b145fa19c38541-0003-measured.tifxyz": {
+      "vertices": 92677,
+      "cells": 91007,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0004/SF-12c0fb3c1cf689-0004-flat.tifxyz": {
+      "vertices": 57478,
+      "cells": 56127,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0004/SF-12c0fb3c1cf689-0004-measured.tifxyz": {
+      "vertices": 42685,
+      "cells": 41550,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0005/SF-d9c9a631614385-0005-flat.tifxyz": {
+      "vertices": 49936,
+      "cells": 48759,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0005/SF-d9c9a631614385-0005-measured.tifxyz": {
+      "vertices": 37346,
+      "cells": 36294,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0006/SF-c2995a6f2ace2f-0006-flat.tifxyz": {
+      "vertices": 86771,
+      "cells": 85020,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0006/SF-c2995a6f2ace2f-0006-measured.tifxyz": {
+      "vertices": 66077,
+      "cells": 64637,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0007/SF-4af4baf71a35da-0007-flat.tifxyz": {
+      "vertices": 77712,
+      "cells": 74802,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0007/SF-4af4baf71a35da-0007-measured.tifxyz": {
+      "vertices": 60734,
+      "cells": 58267,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0008/SF-bf04ee73d1578c-0008-flat.tifxyz": {
+      "vertices": 81964,
+      "cells": 79657,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0008/SF-bf04ee73d1578c-0008-measured.tifxyz": {
+      "vertices": 63394,
+      "cells": 61497,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0009/SF-0cb2bf25407bcc-0009-flat.tifxyz": {
+      "vertices": 82492,
+      "cells": 81104,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0009/SF-0cb2bf25407bcc-0009-measured.tifxyz": {
+      "vertices": 64944,
+      "cells": 63751,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0010/SF-06355fa3f4b84c-0010-flat.tifxyz": {
+      "vertices": 80552,
+      "cells": 78806,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0010/SF-06355fa3f4b84c-0010-measured.tifxyz": {
+      "vertices": 61781,
+      "cells": 60309,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0011/SF-29c9baca8c6d7f-0011-flat.tifxyz": {
+      "vertices": 72374,
+      "cells": 70204,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0011/SF-29c9baca8c6d7f-0011-measured.tifxyz": {
+      "vertices": 56887,
+      "cells": 55076,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0012/SF-17923b28bf1e43-0012-flat.tifxyz": {
+      "vertices": 68426,
+      "cells": 65487,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0012/SF-17923b28bf1e43-0012-measured.tifxyz": {
+      "vertices": 52743,
+      "cells": 50150,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0013/SF-f6f5eac4edd7bc-0013-flat.tifxyz": {
+      "vertices": 67789,
+      "cells": 65712,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0013/SF-f6f5eac4edd7bc-0013-measured.tifxyz": {
+      "vertices": 56213,
+      "cells": 54318,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0014/SF-6b084c104ba3e2-0014-flat.tifxyz": {
+      "vertices": 72024,
+      "cells": 70259,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0014/SF-6b084c104ba3e2-0014-measured.tifxyz": {
+      "vertices": 56445,
+      "cells": 54939,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0015/SF-0eae110d290a05-0015-flat.tifxyz": {
+      "vertices": 70701,
+      "cells": 69373,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0015/SF-0eae110d290a05-0015-measured.tifxyz": {
+      "vertices": 57323,
+      "cells": 56166,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0016/SF-9708042fbcce06-0016-flat.tifxyz": {
+      "vertices": 66303,
+      "cells": 63739,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0016/SF-9708042fbcce06-0016-measured.tifxyz": {
+      "vertices": 51751,
+      "cells": 49588,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0017/SF-330b62dfe19ef2-0017-flat.tifxyz": {
+      "vertices": 69831,
+      "cells": 68346,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0017/SF-330b62dfe19ef2-0017-measured.tifxyz": {
+      "vertices": 54722,
+      "cells": 53500,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0018/SF-52d3af79ecb8bc-0018-flat.tifxyz": {
+      "vertices": 62719,
+      "cells": 61183,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0018/SF-52d3af79ecb8bc-0018-measured.tifxyz": {
+      "vertices": 51810,
+      "cells": 50503,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0019/SF-b9457c2118b0d3-0019-flat.tifxyz": {
+      "vertices": 66614,
+      "cells": 65174,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0019/SF-b9457c2118b0d3-0019-measured.tifxyz": {
+      "vertices": 52524,
+      "cells": 51282,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0020/SF-d90a21c11469c9-0020-flat.tifxyz": {
+      "vertices": 55635,
+      "cells": 53604,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0020/SF-d90a21c11469c9-0020-measured.tifxyz": {
+      "vertices": 42133,
+      "cells": 40525,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0021/SF-0b75edd9b0c45e-0021-flat.tifxyz": {
+      "vertices": 59044,
+      "cells": 57416,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0021/SF-0b75edd9b0c45e-0021-measured.tifxyz": {
+      "vertices": 48605,
+      "cells": 47214,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0022/SF-875ab004ad4dd1-0022-flat.tifxyz": {
+      "vertices": 50609,
+      "cells": 48060,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0022/SF-875ab004ad4dd1-0022-measured.tifxyz": {
+      "vertices": 43755,
+      "cells": 41460,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0023/SF-d5da7b80fa600e-0023-flat.tifxyz": {
+      "vertices": 57752,
+      "cells": 56354,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0023/SF-d5da7b80fa600e-0023-measured.tifxyz": {
+      "vertices": 46710,
+      "cells": 45443,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0024/SF-759e961120bc7f-0024-flat.tifxyz": {
+      "vertices": 55547,
+      "cells": 54138,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0024/SF-759e961120bc7f-0024-measured.tifxyz": {
+      "vertices": 45825,
+      "cells": 44586,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0025/SF-fdc164bfee241a-0025-flat.tifxyz": {
+      "vertices": 53424,
+      "cells": 51648,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0025/SF-fdc164bfee241a-0025-measured.tifxyz": {
+      "vertices": 43510,
+      "cells": 41940,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0026/SF-76c698bb4ede55-0026-flat.tifxyz": {
+      "vertices": 60208,
+      "cells": 58854,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0026/SF-76c698bb4ede55-0026-measured.tifxyz": {
+      "vertices": 44992,
+      "cells": 43849,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0027/SF-dd7bf675deff2d-0027-flat.tifxyz": {
+      "vertices": 61842,
+      "cells": 60740,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0027/SF-dd7bf675deff2d-0027-measured.tifxyz": {
+      "vertices": 44928,
+      "cells": 44029,
+      "max_abs_coord_error": 0.0
+    },
+    "1447/sheet-0029/SF-fd2ea9925ec05b-0029-flat.tifxyz": {
+      "vertices": 38887,
+      "cells": 37315,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "1447/sheet-0029/SF-fd2ea9925ec05b-0029-measured.tifxyz": {
+      "vertices": 30111,
+      "cells": 28744,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0000/SF-9acf8e7ab2a3f7-0000-flat.tifxyz": {
+      "vertices": 151420,
+      "cells": 150217,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0000/SF-9acf8e7ab2a3f7-0000-measured.tifxyz": {
+      "vertices": 121257,
+      "cells": 120296,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0001/SF-094294a7c3cf1a-0001-flat.tifxyz": {
+      "vertices": 150038,
+      "cells": 148744,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0001/SF-094294a7c3cf1a-0001-measured.tifxyz": {
+      "vertices": 119728,
+      "cells": 118719,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0002/SF-c8a528ad0e2e46-0002-flat.tifxyz": {
+      "vertices": 149104,
+      "cells": 147895,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0002/SF-c8a528ad0e2e46-0002-measured.tifxyz": {
+      "vertices": 119327,
+      "cells": 118371,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0003/SF-5ce9c803157582-0003-flat.tifxyz": {
+      "vertices": 141216,
+      "cells": 139782,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0003/SF-5ce9c803157582-0003-measured.tifxyz": {
+      "vertices": 113635,
+      "cells": 112489,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0004/SF-068f9e1d6dd502-0004-flat.tifxyz": {
+      "vertices": 138669,
+      "cells": 137477,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0004/SF-068f9e1d6dd502-0004-measured.tifxyz": {
+      "vertices": 112583,
+      "cells": 111638,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0005/SF-04a3e6e42869c7-0005-flat.tifxyz": {
+      "vertices": 133022,
+      "cells": 131440,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0005/SF-04a3e6e42869c7-0005-measured.tifxyz": {
+      "vertices": 108107,
+      "cells": 106826,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0006/SF-183ad7acf5ef0e-0006-flat.tifxyz": {
+      "vertices": 114747,
+      "cells": 111147,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0006/SF-183ad7acf5ef0e-0006-measured.tifxyz": {
+      "vertices": 96488,
+      "cells": 93525,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0007/SF-6b87cee276900b-0007-flat.tifxyz": {
+      "vertices": 130875,
+      "cells": 128712,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0007/SF-6b87cee276900b-0007-measured.tifxyz": {
+      "vertices": 102718,
+      "cells": 100983,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0008/SF-5aa86965848df0-0008-flat.tifxyz": {
+      "vertices": 127939,
+      "cells": 126317,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0008/SF-5aa86965848df0-0008-measured.tifxyz": {
+      "vertices": 104455,
+      "cells": 103122,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0009/SF-36f3583788d51c-0009-flat.tifxyz": {
+      "vertices": 126450,
+      "cells": 125147,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0009/SF-36f3583788d51c-0009-measured.tifxyz": {
+      "vertices": 103229,
+      "cells": 102224,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0010/SF-f1a56b8d3b80de-0010-flat.tifxyz": {
+      "vertices": 121040,
+      "cells": 119756,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0010/SF-f1a56b8d3b80de-0010-measured.tifxyz": {
+      "vertices": 99791,
+      "cells": 98810,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0011/SF-f1375f0bf38536-0011-flat.tifxyz": {
+      "vertices": 104523,
+      "cells": 100685,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0011/SF-f1375f0bf38536-0011-measured.tifxyz": {
+      "vertices": 90173,
+      "cells": 86753,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0012/SF-b9f108eaac7ae4-0012-flat.tifxyz": {
+      "vertices": 113690,
+      "cells": 112448,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0012/SF-b9f108eaac7ae4-0012-measured.tifxyz": {
+      "vertices": 94386,
+      "cells": 93405,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0013/SF-1a1bea904a6c3a-0013-flat.tifxyz": {
+      "vertices": 110015,
+      "cells": 109076,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0013/SF-1a1bea904a6c3a-0013-measured.tifxyz": {
+      "vertices": 91222,
+      "cells": 90445,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0014/SF-d20a7d31995abb-0014-flat.tifxyz": {
+      "vertices": 104044,
+      "cells": 102982,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0014/SF-d20a7d31995abb-0014-measured.tifxyz": {
+      "vertices": 86848,
+      "cells": 85918,
+      "max_abs_coord_error": 0.0
+    },
+    "211/sheet-0015/SF-657ab6e3b4b230-0015-flat.tifxyz": {
+      "vertices": 90499,
+      "cells": 89138,
+      "max_abs_coord_error": 0.0008544921875
+    },
+    "211/sheet-0015/SF-657ab6e3b4b230-0015-measured.tifxyz": {
+      "vertices": 76115,
+      "cells": 74905,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0000/SF-56b25c4e7d1367-0000-flat.tifxyz": {
+      "vertices": 126741,
+      "cells": 122445,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0000/SF-56b25c4e7d1367-0000-measured.tifxyz": {
+      "vertices": 100747,
+      "cells": 97075,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0001/SF-42de901f12f7b3-0001-flat.tifxyz": {
+      "vertices": 136798,
+      "cells": 132554,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0001/SF-42de901f12f7b3-0001-measured.tifxyz": {
+      "vertices": 105718,
+      "cells": 102249,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0002/SF-9a944e1cdc8c1f-0002-flat.tifxyz": {
+      "vertices": 128883,
+      "cells": 123979,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0002/SF-9a944e1cdc8c1f-0002-measured.tifxyz": {
+      "vertices": 101767,
+      "cells": 97665,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0003/SF-8dc000e7676803-0003-flat.tifxyz": {
+      "vertices": 142466,
+      "cells": 139177,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0003/SF-8dc000e7676803-0003-measured.tifxyz": {
+      "vertices": 107952,
+      "cells": 105297,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0004/SF-3d73f10a1b0826-0004-flat.tifxyz": {
+      "vertices": 143398,
+      "cells": 140311,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0004/SF-3d73f10a1b0826-0004-measured.tifxyz": {
+      "vertices": 107167,
+      "cells": 104750,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0005/SF-6ff20c5ca96119-0005-flat.tifxyz": {
+      "vertices": 93899,
+      "cells": 92191,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0005/SF-6ff20c5ca96119-0005-measured.tifxyz": {
+      "vertices": 74584,
+      "cells": 73095,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0006/SF-284c926a41bfc2-0006-flat.tifxyz": {
+      "vertices": 123745,
+      "cells": 119944,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0006/SF-284c926a41bfc2-0006-measured.tifxyz": {
+      "vertices": 96136,
+      "cells": 92986,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0007/SF-d5d8bc0b94a7ff-0007-flat.tifxyz": {
+      "vertices": 113523,
+      "cells": 110086,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0007/SF-d5d8bc0b94a7ff-0007-measured.tifxyz": {
+      "vertices": 90765,
+      "cells": 87710,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0008/SF-80e8503c019304-0008-flat.tifxyz": {
+      "vertices": 119590,
+      "cells": 116019,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0008/SF-80e8503c019304-0008-measured.tifxyz": {
+      "vertices": 92745,
+      "cells": 89923,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0009/SF-6908e9745a81f7-0009-flat.tifxyz": {
+      "vertices": 119013,
+      "cells": 115980,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0009/SF-6908e9745a81f7-0009-measured.tifxyz": {
+      "vertices": 92061,
+      "cells": 89662,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0010/SF-1cdb11629911c8-0010-flat.tifxyz": {
+      "vertices": 124143,
+      "cells": 121714,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0010/SF-1cdb11629911c8-0010-measured.tifxyz": {
+      "vertices": 94804,
+      "cells": 92790,
+      "max_abs_coord_error": 0.0
+    },
+    "306/sheet-0011/SF-3e0ecaa6056570-0011-flat.tifxyz": {
+      "vertices": 66542,
+      "cells": 63671,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "306/sheet-0011/SF-3e0ecaa6056570-0011-measured.tifxyz": {
+      "vertices": 54788,
+      "cells": 52215,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0000/SF-ff7afb11dce066-0000-flat.tifxyz": {
+      "vertices": 177655,
+      "cells": 173061,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0000/SF-ff7afb11dce066-0000-measured.tifxyz": {
+      "vertices": 124964,
+      "cells": 121729,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0001/SF-cdd095c29f0aab-0001-flat.tifxyz": {
+      "vertices": 154662,
+      "cells": 148722,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0001/SF-cdd095c29f0aab-0001-measured.tifxyz": {
+      "vertices": 112977,
+      "cells": 108473,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0002/SF-89cdf69d40f39e-0002-flat.tifxyz": {
+      "vertices": 86545,
+      "cells": 81483,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0002/SF-89cdf69d40f39e-0002-measured.tifxyz": {
+      "vertices": 66565,
+      "cells": 62629,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0003/SF-bf900630ef1894-0003-flat.tifxyz": {
+      "vertices": 126675,
+      "cells": 121468,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0003/SF-bf900630ef1894-0003-measured.tifxyz": {
+      "vertices": 93031,
+      "cells": 89069,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0004/SF-915d447304e6e5-0004-flat.tifxyz": {
+      "vertices": 116082,
+      "cells": 110859,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0004/SF-915d447304e6e5-0004-measured.tifxyz": {
+      "vertices": 87669,
+      "cells": 83566,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0005/SF-cf0bd99b7bd22f-0005-flat.tifxyz": {
+      "vertices": 96583,
+      "cells": 90254,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0005/SF-cf0bd99b7bd22f-0005-measured.tifxyz": {
+      "vertices": 75070,
+      "cells": 69856,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0006/SF-d35300f407d151-0006-flat.tifxyz": {
+      "vertices": 105785,
+      "cells": 100383,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0006/SF-d35300f407d151-0006-measured.tifxyz": {
+      "vertices": 79501,
+      "cells": 75216,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0007/SF-811942ff73dcd2-0007-flat.tifxyz": {
+      "vertices": 103402,
+      "cells": 98255,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0007/SF-811942ff73dcd2-0007-measured.tifxyz": {
+      "vertices": 77164,
+      "cells": 73051,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0008/SF-f221483c2513e1-0008-flat.tifxyz": {
+      "vertices": 62070,
+      "cells": 58716,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0008/SF-f221483c2513e1-0008-measured.tifxyz": {
+      "vertices": 48147,
+      "cells": 45375,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0009/SF-f4a25fb8adb52d-0009-flat.tifxyz": {
+      "vertices": 60104,
+      "cells": 57026,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0009/SF-f4a25fb8adb52d-0009-measured.tifxyz": {
+      "vertices": 45316,
+      "cells": 42826,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0010/SF-f7dce4515d3757-0010-flat.tifxyz": {
+      "vertices": 90304,
+      "cells": 86321,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0010/SF-f7dce4515d3757-0010-measured.tifxyz": {
+      "vertices": 72082,
+      "cells": 68750,
+      "max_abs_coord_error": 0.0
+    },
+    "841/sheet-0011/SF-35d6460623795c-0011-flat.tifxyz": {
+      "vertices": 95868,
+      "cells": 91418,
+      "max_abs_coord_error": 0.000732421875
+    },
+    "841/sheet-0011/SF-35d6460623795c-0011-measured.tifxyz": {
+      "vertices": 74045,
+      "cells": 70493,
+      "max_abs_coord_error": 0.0
+    }
+  }
+}

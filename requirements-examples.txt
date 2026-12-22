@@ -1,0 +1,4 @@
+-r requirements.txt
+numcodecs>=0.15,<0.18
+requests>=2.32,<3
+

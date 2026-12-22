@@ -1,0 +1,7 @@
+# Numerical release environment, Linux x86_64, CPython 3.12.16.
+numpy==2.5.5
+scipy==1.18.1
+Pillow==13.0.0
+numcodecs==0.17.1
+requests==2.34.2
+

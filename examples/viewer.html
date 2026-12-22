@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheet Forest • Section viewer</title>
+<style>
+:root{color-scheme:light;--text:#132625;--sub:#4c615f;--accent:#086551;--edge:#c9d4cd;--stone:#eff3ef;--dark:#102021;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:15px/1.45 system-ui,sans-serif}
+main{width:min(1300px,100%);margin:0 auto}
+header,nav,.legend,.bar,.title,.position,.choices{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;margin:9px 0 15px}
+h1{font:500 clamp(23px,3vw,34px)/1.18 Georgia,serif;letter-spacing:-.03em;margin:0}
+small,.small{font-size:13px;color:var(--sub)}
+button,select{font:inherit;color:inherit;min-height:36px;border:1px solid var(--edge);background:var(--white);border-radius:7px;cursor:pointer;padding:6px 12px}
+select{max-width:100%;font-weight:550}
+button:hover,select:hover{border-color:var(--accent)}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid #208573;outline-offset:3px}
+button:active{transform:scale(.982)}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+.bar{margin:3px 0 12px;display:grid;grid-template-columns:1fr auto auto}
+.controls,.choices{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.controls button{font:13px/1.1 ui-monospace,monospace;font-variant-numeric:tabular-nums;padding-inline:10px}
+#note{min-height:22px;margin:12px 0;font-size:14px;color:var(--sub)}
+.grid{display:grid;grid-template-columns:1.28fr 1fr;gap:12px}
+figure{min-width:0;margin:0;position:relative}
+.title,.position{justify-content:space-between;font-size:13px}
+.title{padding:9px 0;border-top:1px solid var(--edge)}
+.title strong{font-weight:650;font-size:15px}
+.mono,output,td{font-variant-numeric:tabular-nums}
+canvas{display:block;width:100%;height:clamp(280px,36vw,460px);background:#102021;border-radius:8px;cursor:crosshair;touch-action:pan-y}
+.position{margin:8px 0 3px;color:var(--sub)}
+output{font:12px/1.3 ui-monospace,monospace}
+.legend{margin:9px 0 14px;gap:6px}
+.legend button{font-size:13px;display:flex;gap:7px;align-items:center;min-height:35px;padding:6px 10px}
+.legend button[aria-pressed=true]{background:var(--dark);border-color:var(--dark)}
+.legend i{width:13px;height:4px;background:var(--hue);border-radius:4px;box-shadow:0 0 0 1px #0001}
+.legend button[aria-pressed=false] i{background:transparent;outline:1px solid var(--sub)}
+.legend button:last-of-type{margin-left:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:7px 5px;text-align:right;font-weight:450;border-top:1px solid var(--edge)}
+thead th{font-weight:600;vertical-align:bottom}
+tbody th,thead th:first-child{text-align:left}
+tbody tr:last-child{background:var(--stone)}
+td:last-child{width:22%;text-align:left}
+.rail{display:flex;width:100%;height:9px;overflow:hidden;background:#dce4df;border-radius:2px}
+.rail i{background:var(--accent)}
+.rail b{background:#a9cdbf}
+.rail em{background:#b35838}
+.details{font-size:13px;color:var(--sub);margin:7px 0}
+footer{display:flex;align-items:baseline;gap:9px;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--edge);margin-top:16px;padding:12px 0;color:var(--sub);font-size:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+details p{max-width:80ch;font-size:14px}
+@media(min-width:1000px){main{width:calc(100% - 64px);max-width:1300px;margin-top:24px}}
+@media(max-width:770px){.bar{grid-template-columns:auto auto;gap:9px}.bar select{grid-column:span 2}.bar .choices{justify-content:flex-end}.controls button{font-size:12px;padding-inline:7px}.legend button{font-size:12px;padding-inline:8px}.grid{gap:9px}}
+@media(max-width:560px){body{font-size:14px}.grid{grid-template-columns:1fr}canvas{height:250px}#texture{height:208px}.bar{display:flex;justify-content:space-between}.bar select{width:100%}.legend button:last-of-type{margin-left:0}.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.legend button{justify-content:center;min-height:40px}header small{font-size:11px}td,th{font-size:12px;padding:7px 2px}td:last-child,th:last-child{width:19%}.title strong{font-size:14px}header{margin-bottom:10px}.position{margin-top:4px}.controls{gap:3px}#note{margin:8px 0}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--text:#eaf1ee;--sub:#adbfba;--edge:#415452;--white:#1e2c2e;--stone:#243532;--accent:#13735d;--dark:#213d3d}summary{color:#74d7ba}.legend button[aria-pressed=true]{border-color:#6b958c}}
+</style>
+</head>
+<body>
+<noscript>Enable JavaScript for linked views or see the static comparison plates.</noscript>
+<main>
+<header><h1>Sheet Forest</h1><small id="source"></small></header>
+<div class="bar">
+<select id="sheet" aria-label="Scroll and public reference"></select>
+<nav aria-label="Native Z slice" id="heights" class="controls"></nav>
+<div class="choices"><button id="detail" aria-pressed="true" title="Zoom to the recorded comparison site">Detail</button><button id="full" aria-pressed="false">Full</button></div>
+</div>
+<nav id="methods" class="legend" aria-label="Visible overlays"></nav>
+<div class="grid">
+<figure>
+<div class="title"><strong>CT cross-section</strong><span id="xlabel"></span></div>
+<canvas id="axial" aria-label="Native XY section and surface traces. Click a trace to inspect a point on the flattened sheet."></canvas>
+<div class="position"><output id="coord"></output><span>+X right · +Y down</span></div>
+</figure>
+<figure>
+<div class="title"><strong>Flattened surface</strong><span id="area"></span></div>
+<canvas id="texture" aria-label="Native CT sampled on the flattened surface. Click the mint section line to inspect its location."></canvas>
+<div class="position"><output id="index"></output><span id="metric"></span></div>
+</figure>
+</div>
+<p id="note"></p>
+<table>
+<thead><tr><th scope="col">Full XY section</th><th scope="col">Shared rays</th><th scope="col">≤3 vox.</th><th scope="col">≥8 vox.</th><th scope="col">Coverage</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="details">Bars show all reference rays. Dark green marks close matches, light green intermediate depths, rust large differences and gray missing coverage.</p>
+<details><summary>How to read this comparison</summary>
+<p>Choose a scroll and a Z slice. The buttons toggle the different traces. Tap near the mint curve on either image to locate the same physical point on the other. The full view includes the entire input box. Detail magnifies the recorded comparison site. Black gaps have no displayed texture.</p>
+<p>The percentage under the texture measures how many output triangles stay within ten percent of physical scale in both principal directions. The automatic grids use the same binary mask. Raster processes links in scan order. Ranked favors reliable neighborhoods. Paired retains only corroborated vertices. The mint line intersects the exported, flattened version of the paired surface, so it may differ at edges. The right image averages three CT planes centered on that sheet. It shows texture, not an ink prediction.</p>
+<p>Each row counts rays shared with the public reference for this slice. A depth match is measured along the stated scan axis. The nearest reference crossing is used if a ray hits more than once. The grid for each comparison was selected by total reference coverage in the whole box. A reference can also change layers or miss real material. The downloadable report includes single-point trials and failure cases.</p>
+<p>Scans and M7 surfaces from the <a href="https://scrollprize.org/data">Vesuvius Challenge</a>. Reference grids from its PHerc0211 and PHerc0841 catalogs, <a href="https://github.com/SirProdigle/pherc0306b-first-letters/tree/7e40c10c231b8ebe4c9ce6dbc92e4f931bee1ab3">SirProdigle</a> and <a href="https://huggingface.co/datasets/YoussefMoNader/ink-8um-pherc1447-surfaces/tree/7e4d918712a8d8642a6fdeee45b80217c1e98317">YoussefMoNader</a>. Derived meshes, sections, previews and measurements are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. <a href="https://github.com/Mickey123123/vesuvius-sheet-forest/blob/v1.0.0/NOTICE.md">Full attribution and changes</a>.</p>
+</details>
+<footer><span id="credit">Vesuvius Challenge · CT and derived data under CC BY-NC 4.0</span><span id="marks"></span></footer>
+</main>
+<script>
+"use strict";
+const data=__SHEET_DATA__;
+const $=id=>document.getElementById(id);
+const nn=n=>n.toLocaleString("en-US");
+const labels={reference:"Published",raster:"Raster",ranked:"Ranked",paired:"Paired",flat:"Flattened"};
+const hues={reference:"#ffda64",raster:"#ffa28a",ranked:"#85cfff",paired:"#eb98ff",flat:"#46f5bd"};
+const show=new Set(["reference","flat"]), pics=new Map();
+let model, frame, selected=null, zoom=true, flatMap, xyMap;
+function line(seg,j,t){return [seg[j]+(seg[j+2]-seg[j])*t,seg[j+1]+(seg[j+3]-seg[j+1])*t]}
+function picture(key){
+  if(!pics.has(key)){const img=new Image();pics.set(key,img);img.onload=draw;img.src=data.images[key]}
+  return pics.get(key)
+}
+function button(title,fn){
+ const b=document.createElement("button"); b.type="button";b.textContent=title;b.onclick=fn;return b
+}
+function pressed(b,on){b.setAttribute("aria-pressed",on?"true":"false")}
+function display(which){
+ model=data.sets[which]; $("heights").replaceChildren();
+ model.files.forEach((f,i)=>$("heights").append(button("Z "+nn(f.z),()=>choose(i))));
+ $("source").textContent=model.volume+"  ·  "+model.scale+" µm / voxel";
+ $("area").textContent=model.area.toFixed(1)+" mm²";
+ $("metric").textContent=model.strain+"% within 10%";
+ $("note").textContent=model.note;
+ choose(model.key==="306"?model.files.length-1:Math.floor(model.files.length/2))
+}
+function choose(i){
+ frame=model.files[i];selected=null;
+ [...$("heights").children].forEach((b,j)=>pressed(b,i===j));
+ $("xlabel").textContent="Depth along "+model.axis;
+ $("rows").replaceChildren();
+ let full=frame.reference_rays;
+ for(const key of ["raster","ranked","paired","flat"]){
+  const [yes,n,no]=frame.summary[key];
+  const tr=document.createElement("tr");const th=document.createElement("th");th.textContent=labels[key];th.scope="row";tr.append(th);
+  for(const num of [n,yes,no]){let cell=document.createElement("td");cell.textContent=nn(num);tr.append(cell)}
+  const cell=document.createElement("td"),track=document.createElement("span");track.className="rail";
+  for(const [el,w] of [["i",yes],["b",n-yes-no],["em",no]]){let part=document.createElement(el);part.style.width=(100*w/Math.max(1,full))+"%";track.append(part)}
+  cell.append(track);tr.append(cell);$("rows").append(tr)
+ }
+ $("marks").textContent=(data.preview?"Compact images":"Native images")+" · "+nn(full)+" reference rays";
+ draw()
+}
+function render(canvas,img,shape,curves,center,mark){
+ const w=canvas.clientWidth,h=canvas.clientHeight,ratio=Math.min(3,window.devicePixelRatio||1);
+ canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
+ const ctx=canvas.getContext("2d");ctx.scale(ratio,ratio);
+ ctx.fillStyle="#101b1c";ctx.fillRect(0,0,w,h);
+ const mag=center?Math.min(w/492,h/326):Math.min(w/shape[0],h/shape[1]);
+ const start=center||[shape[0]/2,shape[1]/2];
+ const sx=w/2-Math.max(w/(2*mag),Math.min(shape[0]-w/(2*mag),start[0]))*mag;
+ const sy=h/2-Math.max(h/(2*mag),Math.min(shape[1]-h/(2*mag),start[1]))*mag;
+ const x=shape[0]*mag<=w?(w-shape[0]*mag)/2:sx,y=shape[1]*mag<=h?(h-shape[1]*mag)/2:sy;
+ const tx=v=>x+(v+.5)*mag,ty=v=>y+(v+.5)*mag;
+ if(img.complete&&img.naturalWidth)ctx.drawImage(img,x,y,shape[0]*mag,shape[1]*mag);
+ ctx.save();ctx.beginPath();ctx.rect(x,y,shape[0]*mag,shape[1]*mag);ctx.clip();
+ for(const key of Object.keys(curves)){
+  if(!show.has(key))continue;
+  ctx.beginPath();
+  for(const [x0,y0,x1,y1]of curves[key]){
+   ctx.moveTo(tx(x0),ty(y0));ctx.lineTo(tx(x1),ty(y1))
+  }
+  ctx.lineWidth=key==="reference"?3.7:1.9;ctx.strokeStyle=hues[key];ctx.globalAlpha=key==="reference" ? .78 : 1;ctx.stroke()
+ }
+ ctx.globalAlpha=1;
+ if(mark){
+  const px=tx(mark[0]),py=ty(mark[1]);ctx.beginPath();ctx.arc(px,py,6,0,Math.PI*2);
+  ctx.strokeStyle="#102525";ctx.lineWidth=4;ctx.stroke();ctx.strokeStyle="white";ctx.lineWidth=2;ctx.stroke()
+ }
+ ctx.restore();
+ const len=1000/model.scale*mag,bar=len>w*.34?len/2:len;
+ ctx.fillStyle="rgba(10,22,22,.86)";ctx.fillRect(8,h-31,bar+66,23);
+ ctx.strokeStyle="white";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(15,h-19);ctx.lineTo(15+bar,h-19);ctx.stroke();
+ ctx.fillStyle="white";ctx.font="12px system-ui";ctx.fillText(bar===len?"1 mm":"0.5 mm",22+bar,h-15);
+ return {x,y,mag,w,h,tx,ty}
+}
+function draw(){
+ if(!frame)return;
+ pressed($("detail"),zoom);pressed($("full"),!zoom);
+ for(const b of $("methods").children)if(b.dataset.name)pressed(b,show.has(b.dataset.name));
+ const point=selected?line(frame.lines.flat[selected.i],0,selected.t):null;
+ const uv=selected?line(frame.uv[selected.i],0,selected.t):null;
+ xyMap=render($("axial"),picture(frame.image),model.shape,frame.lines,zoom?frame.focus:null,point);
+ flatMap=render($("texture"),picture(model.tag),model.texture,{flat:frame.uv},null,uv);
+ $("coord").textContent=point?"X "+(model.origin[0]+point[0]).toFixed(1)+" · Y "+(model.origin[1]+point[1]).toFixed(1):"Z "+nn(frame.z);
+ $("index").textContent=uv?"U "+uv[0].toFixed(1)+" · V "+uv[1].toFixed(1):(frame.uv.length?"Tap mint trace":"No crossing")
+}
+function pick(ev,view,curves,onFlat){
+ const box=ev.currentTarget.getBoundingClientRect();
+ const x=(ev.clientX-box.left-view.x)/view.mag-.5, y=(ev.clientY-box.top-view.y)/view.mag-.5;
+ let best=(20/view.mag)**2;selected=null;
+ curves.forEach(([a,b,c,d],i)=>{
+  let u=c-a,v=d-b,t=Math.max(0,Math.min(1,((x-a)*u+(y-b)*v)/Math.max(1e-10,u*u+v*v)));
+  let dist=(x-a-u*t)**2+(y-b-v*t)**2;
+  if(dist<best){best=dist;selected={i,t}}
+ });
+ if(selected){show.add("flat");if(onFlat){
+  let p=line(frame.lines.flat[selected.i],0,selected.t);
+  if(xyMap.tx(p[0])<0||xyMap.tx(p[0])>xyMap.w||xyMap.ty(p[1])<0||xyMap.ty(p[1])>xyMap.h)zoom=false
+ }}
+ draw()
+}
+data.sets.forEach((s,i)=>{let item=document.createElement("option");item.value=i;item.textContent=s.name+"  /  "+s.tag;$("sheet").append(item)});
+$("sheet").onchange=()=>display(+$("sheet").value);
+for(const [key,name]of Object.entries(labels)){
+ const choice=button(name,()=>{if(show.has(key))show.delete(key);else show.add(key);selected=null;draw()});
+ choice.dataset.name=key;const chip=document.createElement("i");chip.style.setProperty("--hue",hues[key]);choice.prepend(chip);
+ $("methods").append(choice)
+}
+$("methods").append(button("Hide lines",()=>{show.clear();selected=null;draw()}));
+$("detail").onclick=()=>{zoom=true;selected=null;draw()};
+$("full").onclick=()=>{zoom=false;draw()};
+$("axial").onclick=e=>pick(e,xyMap,frame.lines.flat,false);
+$("texture").onclick=e=>pick(e,flatMap,frame.uv,true);
+window.addEventListener("resize",draw);
+display(0);
+</script>
+</body></html>

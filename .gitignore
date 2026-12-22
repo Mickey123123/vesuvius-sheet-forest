@@ -1,0 +1,10 @@
+.venv/
+.ruff_cache/
+__pycache__/
+*.pyc
+sheets/forest.so
+sheets/forest.dylib
+sheets/build.json
+cache/
+work/
+

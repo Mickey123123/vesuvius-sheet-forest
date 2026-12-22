@@ -1,0 +1,21 @@
+{
+  "volume": "20250521133212",
+  "name": "PHerc0306B",
+  "microns": 8.64,
+  "axis": "y",
+  "origin_zyx": [
+    9456,
+    2460,
+    4224
+  ],
+  "shape_zyx": [
+    288,
+    344,
+    384
+  ],
+  "mask_zyx_sha256": "45cc765ceae1063138bbe4024c29bdf734dd7f045d0d15f24f6a37cffcfdce15",
+  "xy_z": 9600,
+  "xy_sha256": "cd22de420dc8eff1a6c6de38ec6a5a3cccaecaa4251d384311a0dca099f8c1e9",
+  "mask_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0306B/representations/predictions/surfaces/20250521133212-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "foreground": 5208481
+}
